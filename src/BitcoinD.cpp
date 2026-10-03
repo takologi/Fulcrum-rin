@@ -232,7 +232,7 @@ namespace {
             isCore = subversion.startsWith("/Satoshi:"); // this matches Bitcoin Knots as well
             isBU = subversion.startsWith("/BCH Unlimited:");
             isBCHN = subversion.startsWith("/Bitcoin Cash Node:");
-            isRIN = subversion.startsWith("/RincoinCore:");
+            isRIN = subversion.startsWith("/RincoinCommunityCore:") || subversion.startsWith("/RincoinCore:");
             isLTC = subversion.startsWith("/LitecoinCore:"); // do NOT include isRIN here; Rincoin is tracked independently
             isFlowee = subversion.startsWith("/Flowee:");
             // regular bitcoind, "version" is reliable and always the same format

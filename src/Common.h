@@ -63,7 +63,7 @@ struct BadArgs : Exception { using Exception::Exception; ~BadArgs() override; };
 /// Bump the rin.N counter on every fork-only release. When a new upstream
 /// baseline is merged, advance the upstream-baseline component AND reset the
 /// rin.N counter back to 1 (e.g. "2.1.1-rin.1").
-#define VERSION "2.1.1-rin.1"
+#define VERSION "2.1.1-rin.2"
 /// Upstream cculianu/Fulcrum version this fork is currently rebased on.
 /// Update on every upstream merge so the server.version banner exposes the
 /// upstream baseline; this lets downstream wallet UAs and CVE triage map

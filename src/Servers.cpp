@@ -2033,8 +2033,8 @@ namespace {
         // bitcoin core 25.0+ requires specifying maxburnamount in sendrawtransaction call
         // which also requires first sending maxfeerate, set to 0.1 BTC (default in Core)
         params.push_back(0.1);
-        // set maxburnrate to max BTC supply to preserve pre-25.0 functionality
-        params.push_back(21'000'000);
+        // set maxburnamount to the Rincoin supply ceiling to preserve pre-25.0 functionality
+        params.push_back(168'000'000);
     }
 } // namespace
 void Server::rpc_blockchain_transaction_broadcast(Client *c, const RPC::BatchId batchId, const RPC::Message &m)

@@ -18,6 +18,17 @@ corresponding Fulcrum-RIN build.
 
 ---
 
+## 2.1.1-rin.2 — 2026-10-03
+
+Upstream baseline: Fulcrum **2.1.1** (commit `4b38a75`, tag `v2.1.1`).
+
+Adding `RincoinCommunityCore` as subversion possibility so Rincoin
+Community Core lineage is supported as RPC backend. 
+
+Changing MAX_MONEY from 21,000,000 to 168,000,000 for future compatibility.
+
+---
+
 ## 2.1.1-rin.1 — 2026-05-25
 
 Upstream baseline: Fulcrum **2.1.1** (commit `4b38a75`, tag `v2.1.1`).
