@@ -17,7 +17,7 @@ COPY . .
 RUN qmake6 -makefile PREFIX=/usr Fulcrum.pro && \
     make $MAKEFLAGS install
 
-FROM debian:13.1-slim
+FROM debian:13.5-slim
 
 RUN apt update && \
     apt install -y openssl libqt6network6 zlib1g libbz2-1.0 libjemalloc2 libzmq5 python3 libminiupnpc18 && \
